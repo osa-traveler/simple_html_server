@@ -8,7 +8,8 @@
       "Bash(sudo mkdir:*)",
       "Bash(sudo chown:*)",
       "Bash(sudo mongod:*)",
-      "Bash(pkill:*)"
+      "Bash(pkill:*)",
+      "Bash(git commit:*)"
     ],
     "deny": [],
     "ask": []
