@@ -1,0 +1,13 @@
+{
+  "name": "simple-html-server",
+  "version": "1.0.0",
+  "description": "Simple HTML server to serve static files",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["html", "server", "static", "files"],
+  "author": "",
+  "license": "MIT"
+}
